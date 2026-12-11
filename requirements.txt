@@ -1,0 +1,9 @@
+pandas
+numpy
+beautifulsoup4
+requests
+catboost
+scikit-learn
+matplotlib
+seaborn
+streamlit
